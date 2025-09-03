@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="#{email.confirmation.title}">JiraRush - подтверждение почты</title>
+    <meta content="text/html; charset=UTF-8" http-equiv="Content-Type"/>
+</head>
+<body>
+<p th:text="#{email.confirmation.greeting(${user.firstName})}">Привет, пользователь.</p>
+<p th:text="#{email.confirmation.body}">Текст подтверждения почты.</p>
+<a th:href="${confirmationUrl}" th:text="#{email.confirmation.button}">Подтвердить почту</a>
+</body>
+</html>
